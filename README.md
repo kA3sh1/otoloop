@@ -42,3 +42,9 @@ Macは不要。GitHub Actions の macOS ランナーでビルドする。
   - `ContentView.swift` … 曲一覧・プレイヤー・EQ画面
 - `project.yml` … XcodeGen 用プロジェクト定義
 - `.github/workflows/build-ipa.yml` … クラウドMacで未署名IPAをビルド
+
+## v0.2
+
+- フォルダ階層（新規フォルダ作成、曲の移動）
+- タグ付けとタグ検索・絞り込み
+- フォルダごと取り込み（Googleドライブ等の階層をそのまま再現、重複は自動スキップ）
